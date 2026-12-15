@@ -147,8 +147,8 @@ Training always starts on 2010-02-05. The 4-week gap between training end and ev
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/[username]/[repo-name].git
-cd [repo-name]
+git clone https://github.com/can-aydiin/walmart-retail-demand-forecast.git
+cd walmart-retail-demand-forecast
 ```
 
 ### 2. Add the data
@@ -194,7 +194,7 @@ docker compose up airflow-init
 docker compose up -d
 ```
 
-Open the Airflow UI at http://localhost:8080 (default credentials: `[airflow / airflow]`).
+Open the Airflow UI at http://localhost:8080 (default credentials: `airflow / airflow`).
 
 ### 5. Run the pipeline
 
@@ -240,7 +240,7 @@ docker compose run --rm -p 8888:8888 airflow-worker bash -c \
 ```
 .
 ├── dags/
-│   └── [walmart_pipeline.py]   # Airflow DAG: 7 tasks from load to prediction
+│   └── walmart_pipeline.py   # Airflow DAG: 7 tasks from load to prediction
 ├── sql/
 │   ├── check_raw.sql           # Data quality checks (RAISE EXCEPTION on failure)
 │   ├── staging.sql             # Weekly grid, cleaning, joins → staging.sales_weekly
@@ -252,7 +252,7 @@ docker compose run --rm -p 8888:8888 airflow-worker bash -c \
 │   └── train.py                # Training, prediction, writing results to the ml schema
 ├── notebooks/
 │   ├── 01_baseline.ipynb       # Seasonal-naive baseline
-│   └── [02_models.ipynb]       # LightGBM and XGBoost experiments
+│   └── 02_models.ipynb         # LightGBM and XGBoost experiments
 ├── data/                       # Not tracked: raw CSVs and features.parquet
 ├── models/                     # Not tracked: trained model files
 ├── Dockerfile                  # Airflow image with ML dependencies
