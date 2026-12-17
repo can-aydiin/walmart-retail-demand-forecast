@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+xgboost
+lightgbm
+sqlalchemy
+psycopg2-binary
+apache-airflow-providers-postgres
+pyarrow
+jupyterlab

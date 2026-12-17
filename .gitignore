@@ -1,0 +1,12 @@
+.env
+data/
+models/
+*.parquet
+*.csv
+logs/
+__pycache__/
+.venv/
+config/airflow.cfg
+dags/__pycache__/test-supabase.cpython-313.pyc
+.vscode/settings.json
+
